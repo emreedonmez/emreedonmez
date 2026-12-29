@@ -20,6 +20,6 @@ This REST API saves task changes and their history in one transaction. Integrati
 
 ## On the web
 
-- [Pikopy](https://pikopy.app/) helps Turkish speakers learn Python with short lessons and an in-browser code editor.
+- [Pikopy](https://pikopy.app/) helps Turkish speakers learn Python with short lessons and an in-browser code editor. [How I isolate Python runs](projects/pikopy.md)
 - [İpucum](https://ipucum.com/) brings friends together in real-time multiplayer game rooms.
 - [My 3D portfolio](https://emreedonmez.com/) is an interactive room built with Three.js. [View the source](https://github.com/emreedonmez/BMO-portfolio)
