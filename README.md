@@ -11,12 +11,12 @@ How many reads does it take to pay for an index? In a recorded SQLite run on 50,
 [Simulate index payback](https://emreedonmez.github.io/querylens/?view=lab) · [Try PostgreSQL](https://emreedonmez.github.io/querylens/?view=postgres) · [Read the experiment](https://github.com/emreedonmez/querylens/blob/main/docs/case-study/README.md)
 
 **[HydroScope](https://github.com/emreedonmez/hydroscope)** · Python, scikit-learn, FastAPI, React  
-Which sensor should a diagnostic system check next? I compared strategies for balancing inspection cost and diagnostic accuracy using recorded equipment data.  
-[Replay a recorded case](https://emreedonmez.github.io/hydroscope/#replay) · [Explore the benchmarks](https://emreedonmez.github.io/hydroscope/#benchmarks) · [Read the limitations](https://github.com/emreedonmez/hydroscope/blob/main/docs/LIMITATIONS.md)
+Which cycles should get another sensor reading? On a retrospective replay of 284 hydraulic cycles, ranking by uncertainty yielded 13 more correct component predictions than regular spacing at the same cost. Valve predictions lost four correct calls.<br>
+[Compare equal budgets](https://emreedonmez.github.io/hydroscope/?study=budget#benchmarks) · [Replay a recorded case](https://emreedonmez.github.io/hydroscope/#replay) · [Read the limitations](https://github.com/emreedonmez/hydroscope/blob/main/docs/LIMITATIONS.md)
 
-**[TaskFlow API](https://github.com/emreedonmez/taskflow-api)** · Node.js, Express, SQLite  
-This REST API saves task changes and their history in one transaction. Integration tests verify that archiving a project preserves existing assignments and prevents new ones.  
-[API contract](https://github.com/emreedonmez/taskflow-api/blob/main/docs/openapi.yaml) · [Integration tests](https://github.com/emreedonmez/taskflow-api/blob/main/tests/integration/relationships.test.js)
+**[TaskFlow Teams](https://github.com/emreedonmez/taskflow-api)** · React, Node.js, SQLite, Cloudflare Workers<br>
+Try a shared board in two browsers. Each team has its own database. A card move and its history are saved together, and a stale edit cannot overwrite a teammate’s work. Demo boards expire after seven days.<br>
+[Create a demo board](https://taskflow-teams.e-emreedonmez.workers.dev/?lang=en) · [Local workspace](https://emreedonmez.github.io/taskflow-workspace/) · [Team API](https://github.com/emreedonmez/taskflow-api/blob/main/docs/teams.md) · [Integration tests](https://github.com/emreedonmez/taskflow-api/blob/main/tests/integration/teams.test.js)
 
 ## On the web
 
