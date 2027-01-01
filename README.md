@@ -2,13 +2,13 @@
 
 I’m a software engineering student working on database performance, backend systems and applied machine learning.
 
-[Portfolio](https://emreedonmez.com/) · [LinkedIn](https://www.linkedin.com/in/emreedonmez/)
+[Portfolio](https://emreedonmez.com/) · [CV in English and Turkish](https://emreedonmez.com/resume/) · [LinkedIn](https://www.linkedin.com/in/emreedonmez/)
 
 ## Selected projects
 
-**[QueryLens](https://github.com/emreedonmez/querylens)** · TypeScript, SQLite, WebAssembly  
-Does an index save enough time to justify building it? QueryLens compares query plans and checks that both runs return the same rows. In the sample workload, a customer index speeds up two lookups but barely affects the latest-orders query.  
-[Try it with 50,000 orders](https://emreedonmez.github.io/querylens/?example=customer-workload) · [Read the experiment](https://github.com/emreedonmez/querylens/blob/main/docs/case-study/README.md)
+**[QueryLens](https://github.com/emreedonmez/querylens)** · TypeScript, SQLite, PostgreSQL, WebAssembly<br>
+How many reads does it take to pay for an index? In a recorded SQLite run on 50,000 orders, reducing the share of customer lookups from 80% to 20% raises the estimate from 18 to 68 reads. Change the mix, run it locally and check that both plans return the same rows.<br>
+[Simulate index payback](https://emreedonmez.github.io/querylens/?view=lab) · [Try PostgreSQL](https://emreedonmez.github.io/querylens/?view=postgres) · [Read the experiment](https://github.com/emreedonmez/querylens/blob/main/docs/case-study/README.md)
 
 **[HydroScope](https://github.com/emreedonmez/hydroscope)** · Python, scikit-learn, FastAPI, React  
 Which sensor should a diagnostic system check next? I compared strategies for balancing inspection cost and diagnostic accuracy using recorded equipment data.  
